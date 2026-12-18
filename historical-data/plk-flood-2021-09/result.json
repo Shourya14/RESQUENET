@@ -1,0 +1,233 @@
+{
+  "model": "resqnet-spectral-change-1.0",
+  "modelType": "deterministic spectral change detection (not a trained neural network)",
+  "parameters": {
+    "waterMNDWI": 0.2,
+    "baselineMNDWI": 0.0,
+    "waterChange": 0.2,
+    "waterMaxNDVI": 0.3,
+    "burnDNBR": 0.27,
+    "burnMinBaselineNDVI": 0.3,
+    "burnMinNDVIDrop": 0.15,
+    "minPixels": 9,
+    "minValidFraction": 0.1,
+    "maxDetections": 25,
+    "cloudBufferPixels": 1
+  },
+  "analysisFingerprint": "9d6465f9abebe4d79404511315295f13b85b1ee906e03170c477c9b8f0e6eb97",
+  "manifest": {
+    "schema": "resqnet-s2-pair-v1",
+    "bands": [
+      "blue",
+      "green",
+      "red",
+      "nir",
+      "swir16",
+      "swir22",
+      "scl"
+    ],
+    "units": "surface_reflectance",
+    "simulated": false,
+    "source": "Copernicus Sentinel-2 L2A via Element 84 Earth Search / AWS sentinel-cogs",
+    "before": {
+      "sceneId": "S2B_49MHT_20210808_0_L2A",
+      "observedAt": "2021-08-08T02:48:32.832000Z",
+      "catalogUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_49MHT_20210808_0_L2A",
+      "calibration": {
+        "green": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "red": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "nir": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "blue": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir16": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir22": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        }
+      }
+    },
+    "after": {
+      "sceneId": "S2B_49MHT_20210917_0_L2A",
+      "observedAt": "2021-09-17T02:48:27.974000Z",
+      "catalogUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_49MHT_20210917_0_L2A",
+      "calibration": {
+        "nir": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "blue": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "red": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "green": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir22": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir16": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        }
+      }
+    },
+    "requestedBounds": [
+      113.9105,
+      -2.2175,
+      113.94,
+      -2.1901
+    ],
+    "license": "Contains modified Copernicus Sentinel data; free and open access.",
+    "documentedEvent": {
+      "id": "PLK-FLOOD-2021-09",
+      "title": "Palangka Raya flood \u2014 September 2021",
+      "category": "flood",
+      "eventDate": "2021-09-17",
+      "reportedDate": "2021-09-15",
+      "lat": -2.2005,
+      "lon": 113.9215,
+      "locationPrecision": "Representative point within the demo crop; the report covers several districts, not this exact coordinate.",
+      "summary": "BNPB reported flooding in Pahandut, Jekan Raya, Sabangau and Bukit Batu from 10 September. A provincial report confirms aerial inspection of flooded parts of Palangka Raya on 17 September.",
+      "sources": [
+        {
+          "title": "BNPB flood report, 15 September 2021",
+          "url": "https://bnpb.go.id/berita/intensitas-hujan-berkurang-bantu-surutkan-banjir-yang-melanda-empat-kecamatan-di-palangka-raya-"
+        },
+        {
+          "title": "Provincial government flood inspection, 17 September 2021",
+          "url": "https://www.kalteng.go.id/berita/read/1548/gubernur-kalteng-kembali-pantau-banjir-katingan-via-udara"
+        }
+      ],
+      "historical": true,
+      "eventEvidence": "Documented historical flood; per-pixel inundation labels are not independently validated."
+    }
+  },
+  "inputSHA256": "50f1e7dbed68a30892feb6183f38c7312c6aa3062de485cafe244d62b022526d",
+  "status": "candidates_found",
+  "validFraction": 0.25414673046251995,
+  "excludedFraction": 0.74585326953748,
+  "pixelAreaM2": 400.0,
+  "shape": [
+    152,
+    165
+  ],
+  "crs": "EPSG:32749",
+  "bounds": [
+    113.91040473326854,
+    -2.217500107699657,
+    113.94009752321897,
+    -2.18997417374837
+  ],
+  "totalCandidateRegions": 4,
+  "omittedRegions": 0,
+  "detections": [
+    {
+      "id": 1,
+      "category": "flood",
+      "areaHa": 1.2,
+      "pixelCount": 30,
+      "lat": -2.1967819666802266,
+      "lon": 113.92415965755225,
+      "meanDNBR": -0.601621687412262,
+      "meanMNDWI": 0.7134115099906921,
+      "observedAt": "2021-09-17T02:48:27.974000+00:00",
+      "verification": "unverified",
+      "interpretation": "Possible new inundation; seasonal water changes are possible"
+    },
+    {
+      "id": 2,
+      "category": "flood",
+      "areaHa": 1.0,
+      "pixelCount": 25,
+      "lat": -2.202896103092047,
+      "lon": 113.93926055260586,
+      "meanDNBR": -0.5143375992774963,
+      "meanMNDWI": 0.6381984949111938,
+      "observedAt": "2021-09-17T02:48:27.974000+00:00",
+      "verification": "unverified",
+      "interpretation": "Possible new inundation; seasonal water changes are possible"
+    },
+    {
+      "id": 3,
+      "category": "burn_scar",
+      "areaHa": 0.52,
+      "pixelCount": 13,
+      "lat": -2.1944405538785863,
+      "lon": 113.9202032161004,
+      "meanDNBR": 0.3188363313674927,
+      "meanMNDWI": -0.2556324899196625,
+      "observedAt": "2021-09-17T02:48:27.974000+00:00",
+      "verification": "unverified",
+      "interpretation": "Possible burn scar / vegetation disturbance; not evidence of an active fire"
+    },
+    {
+      "id": 4,
+      "category": "flood",
+      "areaHa": 0.4,
+      "pixelCount": 10,
+      "lat": -2.205633737891777,
+      "lon": 113.92561397821747,
+      "meanDNBR": -0.4603068232536316,
+      "meanMNDWI": 0.6718883514404297,
+      "observedAt": "2021-09-17T02:48:27.974000+00:00",
+      "verification": "unverified",
+      "interpretation": "Possible new inundation; seasonal water changes are possible"
+    }
+  ],
+  "limitations": [
+    "Candidate evidence, not confirmed emergencies or calibrated probabilities.",
+    "Optical images cannot see through cloud; no candidates does not establish safety.",
+    "Seasonal water, shadows, harvest and vegetation changes can mimic hazards.",
+    "Burn scars are not active-fire detections. Acquisition time is not live event time."
+  ],
+  "mapBounds": [
+    113.91040473326854,
+    -2.217533100730511,
+    113.94012514471986,
+    -2.18997417374837
+  ]
+}

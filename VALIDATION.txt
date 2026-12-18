@@ -1,0 +1,42 @@
+test_random_graphs_against_reference (test_engine.EngineTests.test_random_graphs_against_reference) ... ok
+test_rank_search_and_ties (test_engine.EngineTests.test_rank_search_and_ties) ... ok
+test_route_and_resource_selection (test_engine.EngineTests.test_route_and_resource_selection) ... ok
+test_stack_and_validation (test_engine.EngineTests.test_stack_and_validation) ... ok
+test_clouds_excluded (test_imagery.ImageryTests.test_clouds_excluded) ... ok
+test_invalid_zip (test_imagery.ImageryTests.test_invalid_zip) ... ok
+test_no_change (test_imagery.ImageryTests.test_no_change) ... ok
+test_real_packages (test_imagery.ImageryTests.test_real_packages) ... /workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-fixed/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+ok
+test_manual (test_browser.BrowserTests.test_manual) ... ok
+test_rerouting (test_browser.BrowserTests.test_rerouting) ... ok
+test_satellite (test_browser.BrowserTests.test_satellite) ... ok
+test_walkthrough (test_browser.BrowserTests.test_walkthrough) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 12.083s
+
+OK
+test_unreachable_from_road_node (test_browser.BrowserTests.test_unreachable_from_road_node) ... ok
+test_reset_ignores_inflight_analysis (test_browser.BrowserTests.test_reset_ignores_inflight_analysis) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.082s
+
+OK

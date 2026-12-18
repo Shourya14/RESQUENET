@@ -1,0 +1,12 @@
+REAL SATELLITE TEST IMAGES
+
+Extract this outer ZIP first. In RESQNET > Satellite Model, choose one of the three numbered ZIPs, then Analyse uploaded images.
+
+01: full scene pair; 02: river crop; 03: vegetation crop. All are actual Sentinel-2 pixels, not generated images. Smaller crops retain original pixel values and georeferencing.
+Before: 28 July 2025. After: 23 September 2025. These are historical images, not current emergency reports.
+
+The PNGs are visual before/after/labelled previews only; upload the numbered ZIPs for inference. Each ZIP contains before.tif, after.tif and manifest.json. GeoTIFF bands are blue, green, red, NIR, SWIR1, SWIR2 and scene classification.
+
+Blue labels possible new water; orange labels possible burn scars/vegetation disturbance. Candidate labels are model outputs, not confirmed disaster ground truth. Use one package per fresh session when checking counts: crops overlap the full scene and can represent the same event. Re-uploading the identical pair is deduplicated.
+
+Source: Copernicus Sentinel-2 L2A via Element 84 Earth Search / AWS sentinel-cogs. Contains modified Copernicus Sentinel data; free and open access. Scene IDs, times and calibration are preserved in each manifest.

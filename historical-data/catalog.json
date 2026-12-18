@@ -1,0 +1,81 @@
+{
+  "dataset": "RESQNET documented historical floods",
+  "events": [
+    {
+      "id": "PLK-FLOOD-2021-09",
+      "title": "Palangka Raya flood \u2014 September 2021",
+      "category": "flood",
+      "eventDate": "2021-09-17",
+      "reportedDate": "2021-09-15",
+      "lat": -2.2005,
+      "lon": 113.9215,
+      "locationPrecision": "Representative point within the demo crop; the report covers several districts, not this exact coordinate.",
+      "summary": "BNPB reported flooding in Pahandut, Jekan Raya, Sabangau and Bukit Batu from 10 September. A provincial report confirms aerial inspection of flooded parts of Palangka Raya on 17 September.",
+      "sources": [
+        {
+          "title": "BNPB flood report, 15 September 2021",
+          "url": "https://bnpb.go.id/berita/intensitas-hujan-berkurang-bantu-surutkan-banjir-yang-melanda-empat-kecamatan-di-palangka-raya-"
+        },
+        {
+          "title": "Provincial government flood inspection, 17 September 2021",
+          "url": "https://www.kalteng.go.id/berita/read/1548/gubernur-kalteng-kembali-pantau-banjir-katingan-via-udara"
+        }
+      ],
+      "historical": true,
+      "eventEvidence": "Documented historical flood; per-pixel inundation labels are not independently validated.",
+      "package": "plk-flood-2021-09.zip",
+      "previewDir": "plk-flood-2021-09",
+      "imageBefore": "2021-08-08T02:48:32.832000Z",
+      "imageAfter": "2021-09-17T02:48:27.974000Z",
+      "usableFraction": 0.25414673046251995,
+      "candidateRegions": 4,
+      "analysisStatus": "candidates_found",
+      "sha256": "50f1e7dbed68a30892feb6183f38c7312c6aa3062de485cafe244d62b022526d",
+      "bounds": [
+        113.91040473326854,
+        -2.217500107699657,
+        113.94009752321897,
+        -2.18997417374837
+      ]
+    },
+    {
+      "id": "PLK-RAMBANG-2021-11",
+      "title": "Pelabuhan Rambang flood \u2014 November 2021",
+      "category": "flood",
+      "eventDate": "2021-11-19",
+      "reportedDate": "2021-11-19",
+      "lat": -2.2037667,
+      "lon": 113.9399451,
+      "locationPrecision": "OpenStreetMap marina location (node 4227724609), not a surveyed flood boundary.",
+      "summary": "The provincial government documented a visit to flood-affected residents at Pelabuhan Rambang on 19 November 2021. The event-time satellite observation on 21 November is mostly cloudy.",
+      "reportedPeople": 301,
+      "reportedPeopleAsOf": "2021-11-18",
+      "sources": [
+        {
+          "title": "Provincial government: Pelabuhan Rambang flood, 19 November 2021",
+          "url": "https://www.kalteng.go.id/berita/read/1714/gubernur-kalteng-tinjau-banjir-di-pelabuhan-rambang-palangka-raya"
+        },
+        {
+          "title": "OSM location reference (not disaster evidence)",
+          "url": "https://www.openstreetmap.org/node/4227724609"
+        }
+      ],
+      "historical": true,
+      "eventEvidence": "Documented historical flood; per-pixel inundation labels are not independently validated.",
+      "package": "plk-rambang-2021-11.zip",
+      "previewDir": "plk-rambang-2021-11",
+      "imageBefore": "2021-11-06T02:48:32.361000Z",
+      "imageAfter": "2021-11-21T02:48:31.943000Z",
+      "usableFraction": 0.0017543859649122807,
+      "candidateRegions": 0,
+      "analysisStatus": "insufficient_clear_pixels",
+      "sha256": "e0050e2aa0fa24772dec424c53928a6322bac478614330c4bcd7ac60e993f472",
+      "bounds": [
+        113.91040473326854,
+        -2.217500107699657,
+        113.94009752321897,
+        -2.18997417374837
+      ]
+    }
+  ]
+}

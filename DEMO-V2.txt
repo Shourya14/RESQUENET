@@ -1,0 +1,1 @@
+This file is retained for compatibility. The current walkthrough and repaired flows are documented in README.md and START-HERE.txt. Old E10 closure instructions no longer apply.

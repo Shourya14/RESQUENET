@@ -1,0 +1,48 @@
+test_random_graphs_against_reference (test_engine.EngineTests.test_random_graphs_against_reference) ... ok
+test_rank_search_and_ties (test_engine.EngineTests.test_rank_search_and_ties) ... ok
+test_route_and_resource_selection (test_engine.EngineTests.test_route_and_resource_selection) ... ok
+test_stack_and_validation (test_engine.EngineTests.test_stack_and_validation) ... ok
+test_clouds_excluded (test_imagery.ImageryTests.test_clouds_excluded) ... ok
+test_invalid_zip (test_imagery.ImageryTests.test_invalid_zip) ... ok
+test_no_change (test_imagery.ImageryTests.test_no_change) ... ok
+test_real_packages (test_imagery.ImageryTests.test_real_packages) ... /workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+ok
+test_packages_and_geographic_bounds (test_historical.HistoricalDataTests.test_packages_and_geographic_bounds) ... /workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+/workspace/work/RESQNET-events/imagery_model.py:113: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+  x,y=after['transform']*(col+.5,row+.5);lon,lat=project(after['crs'],'EPSG:4326',[x],[y])
+ok
+test_documented_report_and_image_attachment (test_historical.HistoricalBrowserTests.test_documented_report_and_image_attachment) ... ok
+test_known_upload_imports_one_historical_event (test_historical.HistoricalBrowserTests.test_known_upload_imports_one_historical_event) ... ok
+test_manual (test_historical.HistoricalBrowserTests.test_manual) ... ok
+test_rerouting (test_historical.HistoricalBrowserTests.test_rerouting) ... ok
+test_reset_ignores_inflight_analysis (test_historical.HistoricalBrowserTests.test_reset_ignores_inflight_analysis) ... ok
+test_satellite (test_historical.HistoricalBrowserTests.test_satellite) ... ok
+test_unreachable_from_road_node (test_historical.HistoricalBrowserTests.test_unreachable_from_road_node) ... ok
+test_walkthrough (test_historical.HistoricalBrowserTests.test_walkthrough) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 20.309s
+
+OK

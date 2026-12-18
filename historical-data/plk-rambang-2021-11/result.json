@@ -1,0 +1,182 @@
+{
+  "model": "resqnet-spectral-change-1.0",
+  "modelType": "deterministic spectral change detection (not a trained neural network)",
+  "parameters": {
+    "waterMNDWI": 0.2,
+    "baselineMNDWI": 0.0,
+    "waterChange": 0.2,
+    "waterMaxNDVI": 0.3,
+    "burnDNBR": 0.27,
+    "burnMinBaselineNDVI": 0.3,
+    "burnMinNDVIDrop": 0.15,
+    "minPixels": 9,
+    "minValidFraction": 0.1,
+    "maxDetections": 25,
+    "cloudBufferPixels": 1
+  },
+  "analysisFingerprint": "d03f26c44b854d91761f2f47134f358d93260471bda3b7e18ffe3536fceaceab",
+  "manifest": {
+    "schema": "resqnet-s2-pair-v1",
+    "bands": [
+      "blue",
+      "green",
+      "red",
+      "nir",
+      "swir16",
+      "swir22",
+      "scl"
+    ],
+    "units": "surface_reflectance",
+    "simulated": false,
+    "source": "Copernicus Sentinel-2 L2A via Element 84 Earth Search / AWS sentinel-cogs",
+    "before": {
+      "sceneId": "S2B_49MHT_20211106_0_L2A",
+      "observedAt": "2021-11-06T02:48:32.361000Z",
+      "catalogUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_49MHT_20211106_0_L2A",
+      "calibration": {
+        "red": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "blue": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "nir": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "green": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir16": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir22": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        }
+      }
+    },
+    "after": {
+      "sceneId": "S2A_49MHT_20211121_0_L2A",
+      "observedAt": "2021-11-21T02:48:31.943000Z",
+      "catalogUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_49MHT_20211121_0_L2A",
+      "calibration": {
+        "nir": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "blue": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "red": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "green": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir16": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        },
+        "swir22": {
+          "scale": 0.0001,
+          "offsetAppliedHere": 0,
+          "providerOffsetApplied": false,
+          "processingBaseline": 3.01
+        }
+      }
+    },
+    "requestedBounds": [
+      113.9105,
+      -2.2175,
+      113.94,
+      -2.1901
+    ],
+    "license": "Contains modified Copernicus Sentinel data; free and open access.",
+    "documentedEvent": {
+      "id": "PLK-RAMBANG-2021-11",
+      "title": "Pelabuhan Rambang flood \u2014 November 2021",
+      "category": "flood",
+      "eventDate": "2021-11-19",
+      "reportedDate": "2021-11-19",
+      "lat": -2.2037667,
+      "lon": 113.9399451,
+      "locationPrecision": "OpenStreetMap marina location (node 4227724609), not a surveyed flood boundary.",
+      "summary": "The provincial government documented a visit to flood-affected residents at Pelabuhan Rambang on 19 November 2021. The event-time satellite observation on 21 November is mostly cloudy.",
+      "reportedPeople": 301,
+      "reportedPeopleAsOf": "2021-11-18",
+      "sources": [
+        {
+          "title": "Provincial government: Pelabuhan Rambang flood, 19 November 2021",
+          "url": "https://www.kalteng.go.id/berita/read/1714/gubernur-kalteng-tinjau-banjir-di-pelabuhan-rambang-palangka-raya"
+        },
+        {
+          "title": "OSM location reference (not disaster evidence)",
+          "url": "https://www.openstreetmap.org/node/4227724609"
+        }
+      ],
+      "historical": true,
+      "eventEvidence": "Documented historical flood; per-pixel inundation labels are not independently validated."
+    }
+  },
+  "inputSHA256": "e0050e2aa0fa24772dec424c53928a6322bac478614330c4bcd7ac60e993f472",
+  "status": "insufficient_clear_pixels",
+  "validFraction": 0.0017543859649122807,
+  "excludedFraction": 0.9982456140350877,
+  "pixelAreaM2": 400.0,
+  "shape": [
+    152,
+    165
+  ],
+  "crs": "EPSG:32749",
+  "bounds": [
+    113.91040473326854,
+    -2.217500107699657,
+    113.94009752321897,
+    -2.18997417374837
+  ],
+  "totalCandidateRegions": 0,
+  "omittedRegions": 0,
+  "detections": [],
+  "limitations": [
+    "Candidate evidence, not confirmed emergencies or calibrated probabilities.",
+    "Optical images cannot see through cloud; no candidates does not establish safety.",
+    "Seasonal water, shadows, harvest and vegetation changes can mimic hazards.",
+    "Burn scars are not active-fire detections. Acquisition time is not live event time."
+  ],
+  "mapBounds": [
+    113.91040473326854,
+    -2.217533100730511,
+    113.94012514471986,
+    -2.18997417374837
+  ]
+}

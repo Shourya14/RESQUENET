@@ -1,0 +1,26 @@
+GUIDED DASHBOARD UPDATE
+
+Read HOW-TO-USE.md for a complete walkthrough and the C/Python/JavaScript breakdown.
+Stop the older server (Ctrl+C), run RUN.bat in this folder, and press Ctrl+F5 in the browser.
+The numbered button now names each action. The banner confirms completion or explains failures.
+Units pause for route inspection and the arrival step unlocks only when they arrive.
+
+RESQNET REPAIRED DEMO
+
+Extract the entire ZIP before starting.
+Windows: run RUN.bat. Requires Python and a C compiler (GCC/Clang/MSVC).
+Other systems: follow README.md.
+Open http://127.0.0.1:8000 after the terminal prints the URL.
+
+Try Manual Reports -> Create incident -> Incidents -> Verify -> Dispatch.
+Try Satellite Model -> Analyse supplied satellite images -> 5 candidates added.
+Try Reroute -> Start rerouting demo -> Block road ahead -> purple alternative route.
+
+Use the numbered input ZIPs inside satellite-test-images.zip for upload tests.
+The PNGs are previews only. The model needs the original infrared bands.
+
+Read README.md for full instructions and MODEL_CARD.md for model details.
+
+NEW: Historical Events -> Add documented incident or Analyse satellite pair.
+Includes two documented 2021 floods with real local satellite imagery.
+Read historical-data/READ-ME.md for evidence, image dates and cloud limitations.

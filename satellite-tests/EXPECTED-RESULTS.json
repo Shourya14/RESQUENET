@@ -1,0 +1,32 @@
+[
+  {
+    "package": "01-full-scene.zip",
+    "regions": 5,
+    "categories": [
+      "flood",
+      "flood",
+      "flood",
+      "burn_scar",
+      "burn_scar"
+    ],
+    "usablePixelsPercent": 99.92
+  },
+  {
+    "package": "02-river-crop.zip",
+    "regions": 3,
+    "categories": [
+      "flood",
+      "flood",
+      "flood"
+    ],
+    "usablePixelsPercent": 99.68
+  },
+  {
+    "package": "03-vegetation-crop.zip",
+    "regions": 1,
+    "categories": [
+      "burn_scar"
+    ],
+    "usablePixelsPercent": 99.88
+  }
+]

@@ -1,0 +1,5 @@
+Automated checks for the repaired demo:
+python -m unittest -v test_engine test_imagery test_browser
+
+Browser tests require Playwright and Chromium. See README.md.
+Validation results are included in VALIDATION.txt.
